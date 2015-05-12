@@ -66,7 +66,7 @@ OpenSocial defines the field `author_email` in the OpenSocial gadget definition.
 1. We might be using OpenSocial apps from outside the Go-Lab project who would not want to be notified.
 1. Some App developers in Go-Lab are using it with default e-mail addresses.
 
-We want people subscribing being aware of what they are doing.
+We want people subscribing being aware of the mechanism.
 
 ### Namespaces
 
