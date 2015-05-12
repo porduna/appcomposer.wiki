@@ -177,4 +177,4 @@ For this same reason, the App Composer enables App developers to download the tr
 
 ## Feedback
 
-Please, report any suggestion to [Pablo Orduña](http://pablo.ordunya.com/).
+Please, report any suggestion to [Pablo Orduña](http://morelab.deusto.es/p/pablo-orduna/) and [Luis Rodriguez-Gil](http://morelab.deusto.es/p/luis-rodriguez-gil/).
