@@ -19,7 +19,7 @@ Since you're a developer, you might be interested in other internal details. Tho
 
 You may provide, in addition to English, more languages. Say that you support both English and German. The following situations will apply:
 
-1. For those languages that you provide, the ILS will NEVER use the App Composer. So if you provide English and German, you will always see what you put in those two files. In general, the App Composer will not enable teachers to translate those pages (see details below).
+1. For those languages that you provide, the ILS will NEVER use the App Composer. So if you provide English and German, you will always see what you put in those two files. In general, the App Composer will not enable teachers to translate those pages (see details [below](#updates)).
 1. For those languages that you provide, the ILS will ALWAYS try to use the App Composer automatically. If a teacher translates the app to Spanish, in few seconds / minutes anyone using your application in Go-Lab will see it with those translations.
 
 Therefore the process is automatic. However, you may download the translations in a wide variety of formats in the [development page](http://composer.golabz.eu/translator/dev/apps), and you can copy them to your server and use them in other contexts.
@@ -28,11 +28,11 @@ Therefore the process is automatic. However, you may download the translations i
 
 When App developers update their apps, there are usually new messages. And those messages are sometimes not in the translations served in the servers (e.g., you have a translation to Spanish taken from a previous version). So we detect those messages which are missing or which have the same text in English and in that language, and let teachers change it and consider them "taken from default". 
 
-In these cases, we let teachers translate those texts. But, we explain them that these translations will not be automatically available from the ILS. Instead, the App developers must take those translations manually and update them in their files. The way to do this efficiently is by providing a contact e-mail where to get the translation notifications (see below).
+In these cases, we let teachers translate those texts. But, we explain them that these translations will not be automatically available from the ILS. Instead, the App developers must take those translations manually and update them in their files. The way to do this efficiently is by providing a contact e-mail where to get the [translation notifications](#notifications).
 
 ## Extensions
 
-There are extensions to the OpenSocial system that optimize the process: notifications, namespaces, categories and external applications.
+There are extensions to the OpenSocial system that optimize the process: [notifications](#notifications), [namespaces](#namespaces), [categories](#categories) and [external applications](#external-not-opensocial-applications).
 
 ### Notifications
 
