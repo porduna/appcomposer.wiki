@@ -20,7 +20,7 @@ Since you're a developer, you might be interested in other internal details. Tho
 You may provide, in addition to English, more languages. Say that you support both English and German. The following situations will apply:
 
 1. For those languages that you provide, the ILS will NEVER use the App Composer. So if you provide English and German, you will always see what you put in those two files. In general, the App Composer will not enable teachers to translate those pages (see details [below](#updates)).
-1. For those languages that you provide, the ILS will ALWAYS try to use the App Composer automatically. If a teacher translates the app to Spanish, in few seconds / minutes anyone using your application in Go-Lab will see it with those translations.
+1. For those languages that you DO NOT provide, the ILS will ALWAYS try to use the App Composer automatically. If a teacher translates the app to Spanish, in few seconds / minutes anyone using your application in Go-Lab will see it with those translations.
 
 Therefore the process is automatic. However, you may download the translations in a wide variety of formats in the [development page](http://composer.golabz.eu/translator/dev/apps), and you can copy them to your server and use them in other contexts.
 
