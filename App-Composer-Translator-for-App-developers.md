@@ -4,6 +4,15 @@ If you're an App developer and you , you must use the [OpenSocial i18n guideline
 
 By doing this, teachers will be able to translate your application automatically going [here](http://composer.golabz.eu/translator/). If it is in the [golabz repo](http://www.golabz.eu), then the application will be in the list. Otherwise, they will be able to add it manually by providing the URL.
 
+* [Cases](#cases)
+  * [Updates](#updates)
+* [Extensions](#extensions)
+  * [Notifiations](#notifications)
+  * [Namespaces](#namespaces)
+  * [Categories](#categories)
+  * [External, not-OpenSocial applications](#external-not-opensocial-applications)
+* [Feedback](#feedback)
+
 ## Cases
 
 You may provide, in addition to English, more languages. Say that you support both English and German. The following situations will apply:
