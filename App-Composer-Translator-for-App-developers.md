@@ -32,7 +32,7 @@ In these cases, we let teachers translate those texts. But, we explain them that
 
 ## Extensions
 
-There are extensions to the OpenSocial system that optimize the process: [notifications](#notifications), [namespaces](#namespaces), [categories](#categories) and [external applications](#external-not-opensocial-applications).
+We have provided 4 extensions to the OpenSocial i18n mechanism that optimize the process in the context of Go-Lab: [notifications](#notifications), [namespaces](#namespaces), [categories](#categories) and [external applications](#external-not-opensocial-applications).
 
 ### Notifications
 
