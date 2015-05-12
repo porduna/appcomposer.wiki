@@ -1,6 +1,6 @@
 # App Composer Translator for App developers
 
-If you're an App developer and you , you must use the [OpenSocial i18n guidelines](https://developers.google.com/gadgets/docs/i18n), and, optionally, you may use the Extensions described below.
+If you're an App developer and you want teachers to translate your applications with the App Composer Translator, you must use the [OpenSocial i18n guidelines](https://developers.google.com/gadgets/docs/i18n), and, optionally, you may use the Extensions described below.
 
 By supporting the OpenSocial guidelines, teachers will be able to translate your application automatically [from the App Composer Translator](http://composer.golabz.eu/translator/). If your application is in the [golabz repo](http://www.golabz.eu), then the application will be in the list in the front page of the App Composer Translator. Otherwise, they will be able to add it manually by providing the URL.
 
