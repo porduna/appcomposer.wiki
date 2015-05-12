@@ -7,7 +7,7 @@ By doing this, teachers will be able to translate your application automatically
 * [Cases](#cases)
   * [Updates](#updates)
 * [Extensions](#extensions)
-  * [Notifiations](#notifications)
+  * [Notifications](#notifications)
   * [Namespaces](#namespaces)
   * [Categories](#categories)
   * [External, not-OpenSocial applications](#external-not-opensocial-applications)
