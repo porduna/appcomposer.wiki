@@ -53,11 +53,11 @@ In a matter of minutes, the App Composer Translator will contact this page and s
 
 #### Frequency of e-mails
 
-The system tries to minimize the number of e-mails submitted, while keeping the information fresh. 
+The notification process aims to minimize the number of e-mails submitted, while keeping the information fresh. 
 
-1. The system will send a single e-mail to each recipient (e.g., one to John and one to Jack) with all the changes that have ocurred in all their subscriptions. So if John is subscribed to 3 apps and suddenly the three are changed, he will only receive one mail for the three of them.
-1. The system is run every 5 minutes (could be longer than 5 minutes if other tasks are scheduled).
-1. The system sends an e-mail only when nobody has changed the translation in at least 5 minutes. This means that if somebody is translating an application, and the notification process is run, it will not include that translation. Instead, in the next iteration, if nobody has performed any change (and therefore they have in theory finished), it will be notified.
+1. The notification process will send a single e-mail to each recipient (e.g., one to John and one to Jack) with all the changes that have ocurred in all their subscriptions. So if John is subscribed to 3 apps and suddenly the three are changed, he will only receive one mail for the three of them.
+1. The notification process is run every 5 minutes (could be longer than 5 minutes if other tasks are scheduled).
+1. The notification process sends an e-mail only when nobody has changed the translation in at least 5 minutes. This means that if somebody is translating an application, and the notification process is run, it will not include that translation. Instead, in the next iteration, if nobody has performed any change (and therefore they have in theory finished), it will be notified.
 
 #### Why not using the author field?
 
